@@ -18,7 +18,7 @@ On five CARLA tasks with privileged BEV inputs, OPD improves mean closed-loop su
 
 ## Code
 
-Trust me, very SOOOOON.
+Coming soon.
 
 ## Citation
 
